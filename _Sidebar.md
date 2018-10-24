@@ -1,2 +1,1 @@
-* [test](https://github.com/cristispk/shoppablesocial/wiki) 
-* * [subtest](tststa.com)
+* [test](https://github.com/cristispk/shoppablesocial/wiki) * [subtest](tststa.com)
