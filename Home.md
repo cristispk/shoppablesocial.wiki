@@ -1,1 +1,1 @@
-Welcome to the ShoppableSocial plugin documentation!
+Welcome to the ShoppableSocial Wordpress Plugin documentation!
